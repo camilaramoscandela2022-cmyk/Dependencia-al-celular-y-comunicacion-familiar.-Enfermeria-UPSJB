@@ -30,10 +30,10 @@ de Enfermería.
 - Prueba de hipótesis: Rho de Spearman (α = 0.05)
 
 ## Contenido
-- `documento/`: informe completo
-- `datos/`: base de datos
-- `instrumentos/`: cuestionarios aplicados
-- `resultados/`: tablas y gráficos
+- documento: informe completo
+- datos: base de datos
+- instrumentos: cuestionarios aplicados
+- resultados: tablas y gráficos
 
 ## Aviso
 Trabajo académico. Los datos son anónimos y se usan solo con fines de estudio.
